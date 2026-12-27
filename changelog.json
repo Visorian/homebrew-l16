@@ -163,5 +163,728 @@
         "text": "Install `l16` with Homebrew on macOS and Linux."
       }
     ]
+  },
+  {
+    "version": "0.66.0",
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "Local commands move under `l16 local`, and local `l16 deploy` becomes `l16 local apply`."
+      },
+      {
+        "kind": "breaking",
+        "product": "deploy",
+        "text": "`l16 deploy` replaces `l16 platform`, with `runs` instead of `deployment-runs`."
+      },
+      {
+        "kind": "breaking",
+        "product": "identify",
+        "text": "`l16 identify` replaces `l16 names`."
+      },
+      {
+        "kind": "breaking",
+        "product": "cli",
+        "text": "`l16 context` replaces `l16 names context` and `l16 platform context`."
+      }
+    ]
+  },
+  {
+    "version": "0.65.0",
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "The first `l16 up` on a new cluster takes about a third less time."
+      },
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "A repeated `l16 up` without changes takes less than half the time."
+      },
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "A stopped local cluster is back much sooner."
+      },
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "Code edits compile much faster in development containers."
+      },
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "Hot reload works in containers running as a non-root user."
+      },
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "`l16 pull` no longer ends with an unexpected error on large downloads."
+      }
+    ]
+  },
+  {
+    "version": "0.64.0",
+    "date": "2026-12-22",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Hot-reload only chosen services with `l16 dev --service`."
+      },
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "Independent container images build in parallel."
+      },
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "Development sessions start and stop faster."
+      },
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "Editing one service triggers fewer rebuilds."
+      }
+    ]
+  },
+  {
+    "version": "0.63.0",
+    "date": "2026-12-18",
+    "changes": [
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "With rootless Podman, the local registry keeps running after the command that started it."
+      }
+    ]
+  },
+  {
+    "version": "0.62.0",
+    "date": "2026-12-13",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Run Pods in a gVisor sandbox on a local Kind cluster with `l16 gvisor`."
+      }
+    ]
+  },
+  {
+    "version": "0.61.0",
+    "date": "2026-12-11",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Expose local Kind clusters over wildcard HTTPS with `l16 edge`."
+      }
+    ]
+  },
+  {
+    "version": "0.60.1",
+    "date": "2026-12-06",
+    "changes": [
+      {
+        "kind": "fix",
+        "product": "cli",
+        "text": "Commands use Link16's production server when you don't name one."
+      }
+    ]
+  },
+  {
+    "version": "0.60.0",
+    "date": "2026-12-05",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "identify",
+        "text": "Check, inspect, list and delete Identify names with `l16 names`."
+      },
+      {
+        "kind": "feature",
+        "product": "identify",
+        "text": "Check resource names in Terraform plans and ARM or Bicep templates with `l16 names check`."
+      }
+    ]
+  },
+  {
+    "version": "0.59.1",
+    "date": "2026-11-16",
+    "changes": []
+  },
+  {
+    "version": "0.59.0",
+    "date": "2026-11-15",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Serve the local application over HTTPS with `local.ingressScheme: https`."
+      },
+      {
+        "kind": "feature",
+        "product": "cli",
+        "text": "Sign in with generic OpenID Connect providers using `l16 login` and `--device-code`."
+      },
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "Local clusters with several gateways route each gateway at its own hostname."
+      }
+    ]
+  },
+  {
+    "version": "0.58.0",
+    "date": "2026-11-12",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Secrets an application marks as generated are created and stored for you."
+      }
+    ]
+  },
+  {
+    "version": "0.57.1",
+    "date": "2026-11-12",
+    "changes": [
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "`l16` no longer gives up when the machine is busy with parallel builds."
+      }
+    ]
+  },
+  {
+    "version": "0.57.0",
+    "date": "2026-11-05",
+    "changes": [
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "Stopping `l16 dev` keeps Dapr services attached to their workloads."
+      }
+    ]
+  },
+  {
+    "version": "0.56.0",
+    "date": "2026-11-05",
+    "changes": []
+  },
+  {
+    "version": "0.55.0",
+    "date": "2026-11-04",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Fill secrets with values that your project's preparation creates."
+      }
+    ]
+  },
+  {
+    "version": "0.54.0",
+    "date": "2026-11-04",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "Local projects pull packages with `l16 pull`, replacing `l16 sync` and bundles."
+      },
+      {
+        "kind": "breaking",
+        "product": "deploy",
+        "text": "`l16 platform` no longer creates or promotes releases."
+      },
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "Kind is the only local cluster type, and k3d is no longer supported."
+      },
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "`l16 update` no longer accepts `--release` or `--follow`."
+      },
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "`l16 build` no longer accepts `--restart`."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Hot reload and local deployments work offline after the first `l16 up`."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "List and delete retained local data with `l16 data list` and `l16 data delete`."
+      }
+    ]
+  },
+  {
+    "version": "0.53.0",
+    "date": "2026-11-01",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "Development profiles no longer include the Bicep CLI."
+      }
+    ]
+  },
+  {
+    "version": "0.52.0",
+    "date": "2026-10-30",
+    "changes": [
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "A dropped connection no longer ends `l16 dev` on new Kind clusters."
+      }
+    ]
+  },
+  {
+    "version": "0.51.0",
+    "date": "2026-10-29",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "Projects need devenv 2.4.0 instead of 2.3.1."
+      },
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "New projects start on the stable Radius 0.62 release."
+      }
+    ]
+  },
+  {
+    "version": "0.50.0",
+    "date": "2026-10-28",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Adopt existing Dockerfiles as they are with `l16 new`."
+      }
+    ]
+  },
+  {
+    "version": "0.49.0",
+    "date": "2026-10-28",
+    "changes": [
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "`l16 registry reclaim` also cleans up old development builds."
+      }
+    ]
+  },
+  {
+    "version": "0.48.0",
+    "date": "2026-10-27",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Free disk space from replaced builds with `l16 registry reclaim`."
+      }
+    ]
+  },
+  {
+    "version": "0.47.0",
+    "date": "2026-10-26",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "cli",
+        "text": "Remote commands use `--server` and `L16_SERVER` instead of `--instance` and `L16_INSTANCE`."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Run several instances of a project side by side on separate clusters with `--instance`."
+      }
+    ]
+  },
+  {
+    "version": "0.46.0",
+    "date": "2026-10-26",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Start a background session with `l16 dev --detach`."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Run `l16 dev` in several checkouts on one host at once."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Choose a SecretSpec store per user with `l16 secrets init --provider` and `--profile`."
+      },
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "Docker credential helpers work inside `l16` commands."
+      }
+    ]
+  },
+  {
+    "version": "0.45.0",
+    "date": "2026-10-25",
+    "changes": []
+  },
+  {
+    "version": "0.44.0",
+    "date": "2026-10-25",
+    "changes": [
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "When a port is taken on macOS, `l16` names the process using it."
+      }
+    ]
+  },
+  {
+    "version": "0.43.2",
+    "date": "2026-10-24",
+    "changes": [
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "Hot reload works for apps deployed with a read-only root filesystem."
+      }
+    ]
+  },
+  {
+    "version": "0.43.1",
+    "date": "2026-10-24",
+    "changes": []
+  },
+  {
+    "version": "0.43.0",
+    "date": "2026-10-22",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Run project preparation and install cluster prerequisites during `l16 up`."
+      }
+    ]
+  },
+  {
+    "version": "0.42.0",
+    "date": "2026-10-20",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "Projects linked to Link16 get Radius, Dapr and their tools from its platform release."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Pin a platform release with `l16 update --release` or track it again with `--follow`."
+      }
+    ]
+  },
+  {
+    "version": "0.41.0",
+    "date": "2026-10-18",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "cli",
+        "text": "`l16 bundle download` is no longer available."
+      },
+      {
+        "kind": "feature",
+        "product": "identify",
+        "text": "Generate names from Identify templates with `l16 names`."
+      },
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Create and promote releases with `l16 platform`."
+      },
+      {
+        "kind": "feature",
+        "product": "cli",
+        "text": "Authenticate unattended pipeline runs with `L16_API_KEY`."
+      }
+    ]
+  },
+  {
+    "version": "0.40.0",
+    "date": "2026-10-18",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "Radius and Dapr versions change only through `l16 update`, not on setup or deploy."
+      }
+    ]
+  },
+  {
+    "version": "0.39.1",
+    "date": "2026-10-18",
+    "changes": []
+  },
+  {
+    "version": "0.39.0",
+    "date": "2026-10-18",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Pin the Radius release of a project's local cluster."
+      }
+    ]
+  },
+  {
+    "version": "0.38.0",
+    "date": "2026-10-17",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "The declared Dapr version is now exact, even on existing clusters."
+      }
+    ]
+  },
+  {
+    "version": "0.37.2",
+    "date": "2026-10-17",
+    "changes": []
+  },
+  {
+    "version": "0.37.1",
+    "date": "2026-10-15",
+    "changes": [
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "Local images load into the cluster in parallel."
+      }
+    ]
+  },
+  {
+    "version": "0.37.0",
+    "date": "2026-10-14",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "Deleting the shared local registry asks for confirmation or `--yes` in scripts."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Build one image and roll it out with `l16 build <target> --restart`."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Skip rebuilding unchanged Podman images on `l16 deploy` and `l16 up`."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Share a cluster and database with a second checkout via `l16 setup --adopt-cluster`."
+      }
+    ]
+  },
+  {
+    "version": "0.36.1",
+    "date": "2026-10-05",
+    "changes": []
+  },
+  {
+    "version": "0.36.0",
+    "date": "2026-10-05",
+    "changes": [
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "When the local ingress port is taken on Linux, `l16` names the process using it."
+      }
+    ]
+  },
+  {
+    "version": "0.35.1",
+    "date": "2026-10-03",
+    "changes": [
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "`l16 dev stop` restores production images after a crash."
+      }
+    ]
+  },
+  {
+    "version": "0.35.0",
+    "date": "2026-10-01",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Enable network policies on a separate Kind cluster with `l16 kindnet`."
+      }
+    ]
+  },
+  {
+    "version": "0.34.0",
+    "date": "2026-09-28",
+    "changes": []
+  },
+  {
+    "version": "0.33.1",
+    "date": "2026-09-26",
+    "changes": []
+  },
+  {
+    "version": "0.33.0",
+    "date": "2026-09-25",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Create a project's local Kubernetes Secrets from SecretSpec during `l16 setup`."
+      },
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "Rebuilt local images reliably roll out on the next `l16 deploy`."
+      }
+    ]
+  },
+  {
+    "version": "0.32.0",
+    "date": "2026-09-23",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "`l16 ui` and `l16 new --wizard` are no longer available."
+      },
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "New projects run their first `l16 up` on Linux rootless Podman without manual edits."
+      }
+    ]
+  },
+  {
+    "version": "0.31.2",
+    "date": "2026-09-20",
+    "changes": []
+  },
+  {
+    "version": "0.31.1",
+    "date": "2026-09-19",
+    "changes": []
+  },
+  {
+    "version": "0.31.0",
+    "date": "2026-09-19",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "On macOS ARM64, `l16` starts Docker Desktop or provisions Colima."
+      }
+    ]
+  },
+  {
+    "version": "0.30.0",
+    "date": "2026-09-18",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "Local commands run in a clean environment unless you pass `--inherit-env`."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Set separate replicas, resources and startup probes for `l16 dev`."
+      }
+    ]
+  },
+  {
+    "version": "0.29.2",
+    "date": "2026-09-15",
+    "changes": []
+  },
+  {
+    "version": "0.29.1",
+    "date": "2026-09-15",
+    "changes": []
+  },
+  {
+    "version": "0.29.0",
+    "date": "2026-09-15",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Adopt an existing local cluster with `l16 setup --adopt-cluster`."
+      }
+    ]
+  },
+  {
+    "version": "0.28.1",
+    "date": "2026-09-14",
+    "changes": []
+  },
+  {
+    "version": "0.28.0",
+    "date": "2026-09-14",
+    "changes": [
+      {
+        "kind": "breaking",
+        "product": "local",
+        "text": "Projects must declare their Radius environment file and its Kubernetes namespace."
+      }
+    ]
+  },
+  {
+    "version": "0.27.0",
+    "date": "2026-09-14",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Open an application on a local URL even when its gateway expects another hostname."
+      }
+    ]
+  },
+  {
+    "version": "0.26.0",
+    "date": "2026-09-04",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "See how long each local step takes with `--verbose` or `--json`."
+      }
+    ]
+  },
+  {
+    "version": "0.25.0",
+    "date": "2026-09-04",
+    "changes": []
   }
 ]

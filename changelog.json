@@ -1,0 +1,167 @@
+[
+  {
+    "version": "0.75.0",
+    "date": "2026-12-26",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Prepare secrets with `setup.deliveryPreparation` once a local service is ready."
+      }
+    ]
+  },
+  {
+    "version": "0.74.0",
+    "date": "2026-12-26",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Run Pods in a Kata VM on a local Kind cluster with `l16 local kata`."
+      }
+    ]
+  },
+  {
+    "version": "0.73.0",
+    "date": "2026-12-25",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Build with BuildKit on Podman by setting `providers.containerRuntime.builder: buildkit`."
+      }
+    ]
+  },
+  {
+    "version": "0.72.0",
+    "date": "2026-12-25",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Generate a topology from a Git checkout with `l16 deploy applications generate`."
+      }
+    ]
+  },
+  {
+    "version": "0.71.2",
+    "date": "2026-12-24",
+    "changes": []
+  },
+  {
+    "version": "0.71.1",
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "kind": "fix",
+        "product": "local",
+        "text": "`l16 local registry reclaim` works after removing the selected instance."
+      }
+    ]
+  },
+  {
+    "version": "0.71.0",
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "New local clusters reuse images downloaded by earlier clusters."
+      },
+      {
+        "kind": "feature",
+        "product": "local",
+        "text": "Reclaim images left by deleted instances with `l16 local registry reclaim`."
+      },
+      {
+        "kind": "improvement",
+        "product": "local",
+        "text": "`l16 local doctor` warns when much of the local registry can be reclaimed."
+      }
+    ]
+  },
+  {
+    "version": "0.70.0",
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Pick a cluster's Kubernetes context from a list in the terminal."
+      }
+    ]
+  },
+  {
+    "version": "0.69.0",
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Connect a cluster and wait until it is ready with `l16 deploy clusters connect`."
+      },
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Prepare, list and retry namespace grants with `l16 deploy clusters grants`."
+      },
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Check whether a cluster can take deployments with `l16 deploy clusters readiness`."
+      },
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Repair a stuck resource with `l16 deploy clusters repair`."
+      }
+    ]
+  },
+  {
+    "version": "0.68.0",
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Create, revise and decommission environments with `l16 deploy environments`."
+      },
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Manage clusters with `l16 deploy clusters`."
+      }
+    ]
+  },
+  {
+    "version": "0.67.0",
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Report, inspect, approve and promote releases with `l16 deploy releases`."
+      },
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Follow or cancel runs with `l16 deploy runs wait` and `l16 deploy runs cancel`."
+      },
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "List and report pull request previews with `l16 deploy previews`."
+      },
+      {
+        "kind": "feature",
+        "product": "cli",
+        "text": "Call any Public API operation by name with `l16 api`."
+      },
+      {
+        "kind": "feature",
+        "product": "cli",
+        "text": "Install `l16` with Homebrew on macOS and Linux."
+      }
+    ]
+  }
+]

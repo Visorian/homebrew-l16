@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.76.0",
+    "date": "2026-12-27",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "deploy",
+        "text": "Review, answer and accept a proposed topology with `l16 deploy applications`."
+      }
+    ]
+  },
+  {
     "version": "0.75.0",
     "date": "2026-12-26",
     "changes": [

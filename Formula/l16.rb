@@ -1,26 +1,26 @@
 class L16 < Formula
   desc "Run applications locally with hot reload and inspect Link16"
   homepage "https://link16.com/docs/l16-cli"
-  version "0.77.1"
+  version "0.77.2"
   license "Apache-2.0"
 
   on_macos do
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/Visorian/homebrew-l16/releases/download/v0.77.1/l16_0.77.1_darwin_arm64.tar.gz"
-      sha256 "1f659f571ca2559b94304182cc17b6f2aa9b4de7f0c636f77dc80d6bb97332c7"
+      url "https://github.com/Visorian/homebrew-l16/releases/download/v0.77.2/l16_0.77.2_darwin_arm64.tar.gz"
+      sha256 "c75edcf8601f9accd450fe4746ede8c09409a487d2bd43ee5eab7261a8504d92"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Visorian/homebrew-l16/releases/download/v0.77.1/l16_0.77.1_linux_amd64.tar.gz"
-      sha256 "9adc86aa0b6d10f865d2847ee24b1850a948c05049e88160250f2d3080c82f67"
+      url "https://github.com/Visorian/homebrew-l16/releases/download/v0.77.2/l16_0.77.2_linux_amd64.tar.gz"
+      sha256 "de4dbcb141fd0c9049831bdf69d9426d72c7db57884920aec62411b40f6fada0"
     end
     on_arm do
-      url "https://github.com/Visorian/homebrew-l16/releases/download/v0.77.1/l16_0.77.1_linux_arm64.tar.gz"
-      sha256 "27aaf2a27f938a2b29ab5e04781849a3b755a50787f72dace9b4f23162bffe85"
+      url "https://github.com/Visorian/homebrew-l16/releases/download/v0.77.2/l16_0.77.2_linux_arm64.tar.gz"
+      sha256 "2ad74126d5d0711df32e5a447bd491a7e32dc394b87b3d573ca6b071b4db02b8"
     end
   end
 

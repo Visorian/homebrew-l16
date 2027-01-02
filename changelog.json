@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.78.0",
+    "date": "2027-01-02",
+    "changes": [
+      {
+        "kind": "feature",
+        "product": "cli",
+        "text": "Read API keys from a SecretSpec store when `L16_API_KEY` is unset."
+      }
+    ]
+  },
+  {
     "version": "0.77.2",
     "date": "2026-12-31",
     "changes": [
